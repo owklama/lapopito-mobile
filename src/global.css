@@ -1,0 +1,30 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Light-theme defaults for the color tokens. ThemeProvider overrides these at
+   runtime via NativeWind vars() (see src/theme/colors.ts); these values keep
+   the first paint correct and serve as the fallback. Values are space-separated
+   RGB triplets to support `rgb(var(--token) / <alpha-value>)` opacity. */
+@layer base {
+  :root {
+    --color-primary: 255 56 92;
+    --color-primary-active: 224 11 65;
+    --color-primary-disabled: 255 209 218;
+    --color-error-text: 193 53 21;
+    --color-ink: 34 34 34;
+    --color-body: 63 63 63;
+    --color-muted: 106 106 106;
+    --color-muted-soft: 146 146 146;
+    --color-hairline: 221 221 221;
+    --color-hairline-soft: 235 235 235;
+    --color-border-strong: 193 193 193;
+    --color-canvas: 255 255 255;
+    --color-surface-soft: 247 247 247;
+    --color-surface-card: 255 255 255;
+    --color-surface-strong: 242 242 242;
+    --color-on-primary: 255 255 255;
+    --color-legal-link: 66 139 255;
+    --color-star: 34 34 34;
+  }
+}
